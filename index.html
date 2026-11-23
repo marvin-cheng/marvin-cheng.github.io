@@ -5,9 +5,9 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Marvin Cheng's Website</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Marvin Cheng, Ph.D. | Academic & Research Leadership</title>
+  <meta content="Academic leadership, federal research coordination, and engineering innovation in robotics, control systems, and occupational safety." name="description">
+  <meta content="Marvin Cheng, Mechanical Engineering, Department Chair, Dean, Robotics, NIOSH, NITRD, Mechatronics, Control Systems" name="keywords">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
@@ -27,32 +27,124 @@
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
 
-  <!-- =======================================================
-  * Template Name: MyResume
-  * Updated: Nov 17 2023 with Bootstrap v5.3.2
-  * Template URL: https://bootstrapmade.com/free-html-bootstrap-template-my-resume/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <style>
+    /* Executive enhancements for Leadership Cards & Hero CTAs */
+    .hero-cta {
+      margin-top: 25px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn-exec-primary {
+      background: #0563bb;
+      color: #fff;
+      padding: 10px 24px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 14px;
+      transition: 0.3s;
+      border: 2px solid #0563bb;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-exec-primary:hover {
+      background: #0678e3;
+      border-color: #0678e3;
+      color: #fff;
+    }
+    .btn-exec-outline {
+      background: transparent;
+      color: #0563bb;
+      padding: 10px 24px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 14px;
+      transition: 0.3s;
+      border: 2px solid #0563bb;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-exec-outline:hover {
+      background: #0563bb;
+      color: #fff;
+    }
+    .leadership-card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 28px;
+      height: 100%;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+      border-top: 4px solid #0563bb;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .leadership-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.1);
+    }
+    .leadership-card .icon-box {
+      width: 48px;
+      height: 48px;
+      background: #eef5fc;
+      color: #0563bb;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+    .leadership-card h4 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #45505b;
+      margin-bottom: 8px;
+    }
+    .leadership-card .role-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: #0563bb;
+      background: #eef5fc;
+      padding: 3px 10px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+    .leadership-card p {
+      font-size: 14px;
+      color: #4e5861;
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+    .pillar-summary {
+      max-width: 850px;
+      margin: 0 auto 25px auto;
+      text-align: center;
+      color: #4e5861;
+      font-size: 15px;
+    }
+  </style>
 </head>
 
 <body>
 
   <!-- ======= Mobile nav toggle button ======= -->
-  <!-- <button type="button" class="mobile-nav-toggle d-xl-none"><i class="bi bi-list mobile-nav-toggle"></i></button> -->
   <i class="bi bi-list mobile-nav-toggle d-lg-none"></i>
+
   <!-- ======= Header ======= -->
   <header id="header" class="d-flex flex-column justify-content-center">
 
     <nav id="navbar" class="navbar nav-menu">
       <ul>
-        <li><a href="#hero"  class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-        <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About Me</span></a></li>
-        <li><a href="#news" class="nav-link scrollto"><i class="bx bx-news"></i> <span>Research and Lab News</span></a></li>
-        <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Experiences</span></a></li>
-        <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Projects</span></a></li>
-        <li><a href="#publication" class="nav-link scrollto"><i class="bx bx-book"></i> <span>Recent Publications</span></a></li>
-        <li><a href="#teaching" class="nav-link scrollto"><i class="bx bxs-chalkboard"></i> <span>Teaching Experiences</span></a></li>
+        <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
+        <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>Executive Profile</span></a></li>
+        <li><a href="#leadership" class="nav-link scrollto"><i class="bx bx-buildings"></i> <span>Leadership & Governance</span></a></li>
+        <li><a href="#news" class="nav-link scrollto"><i class="bx bx-news"></i> <span>Research & Lab News</span></a></li>
+        <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Research Pillars</span></a></li>
+        <li><a href="#publication" class="nav-link scrollto"><i class="bx bx-book"></i> <span>Publications & Talks</span></a></li>
+        <li><a href="#teaching" class="nav-link scrollto"><i class="bx bxs-chalkboard"></i> <span>Academic & Mentorship</span></a></li>
+        <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Career & Education</span></a></li>
       </ul>
     </nav><!-- .nav-menu -->
 
@@ -61,153 +153,258 @@
   <!-- ======= Hero Section ======= -->
   <section id="hero" class="d-flex flex-column justify-content-center">
     <div class="container" data-aos="zoom-in" data-aos-delay="100">
-      <h1>Marvin Cheng</h1>
-      <p>I'm <span class="typed" data-typed-items="an engineer, a researcher, a teacher"></span></p>
-      <div class="social-links">
-        <a href="https://twitter.com/MarvinHCheng" class="twitter"><i class="bx bxl-twitter"></i></a>
-        <a href="https://www.facebook.com/marvin.h.cheng" class="facebook"><i class="bx bxl-facebook"></i></a>
-        <a href="https://scholar.google.com/citations?hl=en&user=vdIyXcoAAAAJ" class="google-plus"><i class="bx bxl-google"></i></a>
-        <a href="https://www.linkedin.com/in/marvin-cheng-56864925" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+      <h1>Marvin Cheng, Ph.D.</h1>
+      <p>I'm <span class="typed" data-typed-items="an academic leader, a research strategist, an educator, an engineer"></span></p>
+      <p style="font-size: 18px; max-width: 720px; margin-top: 12px; line-height: 1.5;">
+        Bridging university faculty leadership and federal research coordination in robotics, intelligent control, mechatronics, and human-centered safety.
+      </p>
+      <div class="hero-cta">
+        <a href="assets/CV_Cheng.pdf" class="btn-exec-primary" target="_blank"><i class="bi bi-file-earmark-pdf"></i> Curriculum Vitae</a>
+        <a href="#leadership" class="btn-exec-outline scrollto"><i class="bi bi-diagram-3"></i> Leadership & Governance</a>
+      </div>
+      <div class="social-links" style="margin-top: 22px;">
+        <a href="https://scholar.google.com/citations?hl=en&user=vdIyXcoAAAAJ" class="google-plus" title="Google Scholar"><i class="bx bxl-google"></i></a>
+        <a href="https://www.linkedin.com/in/marvin-cheng-56864925" class="linkedin" title="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+        <a href="https://twitter.com/MarvinHCheng" class="twitter" title="X / Twitter"><i class="bx bxl-twitter"></i></a>
       </div>
     </div>
   </section><!-- End Hero -->
 
   <main id="main">
 
-    <!-- ======= About Section ======= -->
+    <!-- ======= Executive Profile Section ======= -->
     <section id="about" class="about">
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
-          <h2>About Me</h2>
-          <p></p>
+          <h2>Executive Profile</h2>
+          <p>Academic Vision, Institutional Building, and Federal Research Leadership</p>
         </div>
 
         <div class="row">
           <div class="col-lg-4">
-            <img src="assets/img/profile-img.jpg" class="img-fluid" alt="">
+            <img src="assets/img/profile-img.jpg" class="img-fluid rounded shadow-sm" alt="Dr. Marvin Cheng">
           </div>
           <div class="col-lg-8 pt-4 pt-lg-0 content">
-            <h3> </h3>
+            <h3>Academic & Federal Research Leader</h3>
             <p>
-              Marvin Cheng is a research engineer in the Center for Occupational Robotics Research at NIOSH. He is currently the Assistant Coordinator of the Center for the Occupational Robotics Research (CORR), and the Team Lead of the Safety Control Team at the National Institute for Occupational Safety and Health. His research interests include operation safety of robots in workspaces, human-robot interaction, control system, and cyberphysical systems used for human-robot collaboration. He leads the Robotic Research Laboratory in Morgantwon, WV, which investigates operation strategies for robots in various workspaces and mobile sensor networks.
+              I serve as Coordinator of the <strong>Center for Occupational Robotics Research (CORR)</strong> and Team Lead of the <strong>Safety Controls Team</strong> at the National Institute for Occupational Safety and Health (NIOSH), and I co-chair the <strong>NITRD Intelligent Robotics and Autonomous Systems (IRAS)</strong> Interagency Working Group. Across these roles, I guide national research strategy, build cross-agency coalitions, and align emerging technologies with real-world societal impact.
             </p>
-            <div class="row">
+            <p>
+              My prior faculty appointments at <strong>West Virginia University</strong>, <strong>Embry-Riddle Aeronautical University</strong>, and <strong>Georgia Southern University</strong> grounded my commitment to academic excellence—spanning ABET-aligned curriculum modernization, instructional laboratory development, graduate and undergraduate research mentorship, and shared faculty governance.
+            </p>
+            <p>
+              Whether leading a multidisciplinary research center or an academic unit, my leadership philosophy centers on empowering faculty and students: recruiting and developing diverse talent, fostering collaborative partnerships across disciplines and industry, and translating engineering innovation into measurable educational and economic outcomes.
+            </p>
+            <div class="row mt-3">
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Company:</strong> <span>CDC/NIOSH</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Job title:</strong> <span>Assistant Coordinator / Team Lead</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Education:</strong> <span>PhD of Mechanical Engineering</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>School:</strong> <span>Purdue University, 2005</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Organization:</strong> <span>CDC / NIOSH</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Current Role:</strong> <span>CORR Coordinator & Team Lead</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Education:</strong> <span>Ph.D., Mechanical Engineering</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Alma Mater:</strong> <span>Purdue University (2005)</span></li>
                 </ul>
               </div>
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span>marvin-cheng.github.io</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>National Role:</strong> <span>Co-Chair, NITRD IRAS IWG</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Standards:</strong> <span>ANSI/A3 R15.06 & R15.08</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>304.285.5787</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Morgantown, WV</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Location:</strong> <span>Morgantown, WV</span></li>
                 </ul>
               </div>
             </div>
-            <p>
-              <button><a href="assets/CV_Cheng.pdf">Download CV</a></button>  
-              <!-- <button><a href="Blogs.html">Visit Personal Blogs</a></button> -->
-            </p>
-           
+            <div class="mt-3">
+              <a href="assets/CV_Cheng.pdf" class="btn-exec-primary" target="_blank"><i class="bi bi-download"></i> Download Full CV (PDF)</a>
+            </div>
           </div>
         </div>
 
       </div>
-    </section><!-- End About Section -->
+    </section><!-- End Executive Profile Section -->
 
-    <!-- ======= Research News Section ======= -->
-    <section id="news" class="testimonials section-bg">
+    <!-- ======= Administrative & National Leadership Section ======= -->
+    <section id="leadership" class="services section-bg">
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
-          <h2>Research and Lab News</h2>
+          <h2>Administrative & National Leadership</h2>
+          <p>Demonstrated experience in strategic planning, team development, external partnerships, and academic mentorship.</p>
         </div>
 
-        <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="500">
+        <div class="row g-4">
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="leadership-card">
+              <div class="icon-box"><i class="bi bi-diagram-3"></i></div>
+              <span class="role-tag">2018 – Present | CDC / NIOSH</span>
+              <h4>Center & Research Portfolio Management</h4>
+              <p>
+                As Coordinator of the Center for Occupational Robotics Research (CORR) and Safety Controls Team Lead, I direct multidisciplinary research initiatives, recruit and mentor engineers and scientists, manage laboratory infrastructure, and coordinate cross-divisional partnerships across manufacturing, construction, mining, and healthcare sectors.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="leadership-card">
+              <div class="icon-box"><i class="bi bi-bank"></i></div>
+              <span class="role-tag">2024 – Present | White House OSTP / NITRD</span>
+              <h4>Federal Interagency Strategy & Policy</h4>
+              <p>
+                As Co-Chair of the NITRD Intelligent Robotics and Autonomous Systems (IRAS) Interagency Working Group, I facilitate strategic alignment across federal agencies, organize national workshops, and shape R&D priorities connecting academic researchers, federal labs, and industry stakeholders.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="leadership-card">
+              <div class="icon-box"><i class="bi bi-shield-check"></i></div>
+              <span class="role-tag">National & International Committees</span>
+              <h4>Industry Standards & External Engagement</h4>
+              <p>
+                Serving as a committee member for ANSI/A3 R15.06 (Industrial Robots) and R15.08 (Industrial Mobile Robots), I bridge academic scholarship with commercial deployment—creating pathways for corporate partnerships, workforce readiness, and translational technology transfer.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="leadership-card">
+              <div class="icon-box"><i class="bi bi-mortarboard"></i></div>
+              <span class="role-tag">WVU • Embry-Riddle • Georgia Southern</span>
+              <h4>Academic Governance & Student Success</h4>
+              <p>
+                Across three engineering programs, I led undergraduate and graduate curriculum updates, modernized mechatronics and control labs, and mentored student researchers—including advising the WVU team to a <strong>1st-place, $750,000 prize</strong> in NASA's Centennial Sample Return Robot Challenge.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section><!-- End Administrative & National Leadership Section -->
+
+    <!-- ======= Research News Section ======= -->
+    <section id="news" class="testimonials">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Research & Leadership Highlights</h2>
+          <p>Recent keynotes, high-impact publications, and national recognitions.</p>
+        </div>
+
+        <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="300">
           <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="row">
+                <div class="col-lg-4">
+                  <img src="assets/img/News/Nov1726.jpg" class="img-fluid" alt="ARM Institute 10th Annual Member Meeting Presentation">
+                </div>
+                <div class="col-lg-8 pt-4 pt-lg-0 content">
+                  <h4>Invited Presentation at ARM Institute's 10th Annual Member Meeting</h4>
+                  <h5>November 17, 2026</h5>
+                  <p>
+                    I delivered an invited presentation, <i>“Enhancing Safety in Collaborative Workspaces: Defining Attention and Avoidance Zones Using Path Planning with Mobile Robotic Systems,”</i> at the Advanced Robotics for Manufacturing (ARM) Institute’s 10th Annual Member Meeting in Pittsburgh, Pennsylvania, highlighting translational strategies for safe human-robot collaboration in manufacturing.
+                  </p>
+                  <p>
+                    <button type="submit"><a href="https://arminstitute.org/news/500-members/" target="_blank" rel="noopener noreferrer">ARM Member Meeting</a></button>
+                    <button type="submit"><a href="InvitedTalks.html">Invited Talks</a></button>
+                  </p>
+                </div>
+              </div>
+            </div><!-- End News item -->
 
             <div class="swiper-slide">
               <div class="row">
                 <div class="col-lg-4">
-                  <img src="assets/img/blogs/IROS2026_Demolition_Robot.png" class="img-fluid" alt="Demolition robot operating area and hazard zone used in construction robotics research">
+                  <img src="assets/img/News/Nov0926.jpg" class="img-fluid" alt="SAFER AG Workshop Panel on AI Foundations and Autonomous Robotics">
+                </div>
+                <div class="col-lg-8 pt-4 pt-lg-0 content">
+                  <h4>Invited Panelist at SAFER AG Workshop</h4>
+                  <h5>November 9, 2026</h5>
+                  <p>
+                    I served as an invited panelist on <i>“AI Foundations, Data Governance, and Multimodal Systems”</i> at the Safety for Emerging Robotics and Autonomous Agriculture (SAFER AG) Workshop in Pittsburgh, Pennsylvania, discussing trustworthy AI, multimodal sensing, and safety assurance in autonomous field robotics.
+                  </p>
+                  <p>
+                    <button type="submit"><a href="https://digitalag.illinois.edu/2026-safer-ag-workshop/" target="_blank" rel="noopener noreferrer">SAFER AG Workshop</a></button>
+                    <button type="submit"><a href="InvitedTalks.html">Invited Talks</a></button>
+                  </p>
+                </div>
+              </div>
+            </div><!-- End News item -->
+            <div class="swiper-slide">
+              <div class="row align-items-center">
+                <div class="col-lg-4">
+                  <img src="assets/img/blogs/IROS2026_Demolition_Robot.png" class="img-fluid rounded" alt="Demolition robot operating area and hazard zone used in construction robotics research">
                 </div>
                 <div class="col-lg-8 pt-4 pt-lg-0 content">
                   <h4>Invited Keynote at IROS Future of Construction Workshop</h4>
                   <h5>September 27, 2026</h5>
                   <p>
-                    I delivered the invited keynote, <i>“Advancing Robotics Safety in Construction—Robot Collaboration, Automation, and Intelligent Systems,”</i> at the 5th Workshop on Future of Construction: Collaborative Robots for Fabrication, Manufacturing, and Inspection, held in conjunction with the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) in Pittsburgh, Pennsylvania. The talk highlighted human-centered robotics, construction automation, and approaches for translating robotics research into safer real-world deployment.
+                    Delivered the invited keynote, <i>“Advancing Robotics Safety in Construction—Robot Collaboration, Automation, and Intelligent Systems,”</i> at the 5th Workshop on Future of Construction held in conjunction with IEEE/RSJ IROS in Pittsburgh, PA. The address highlighted human-centered robotics, construction automation, and frameworks for translating university and federal research into safe real-world deployment.
                   </p>
-                  <p><button type="submit"><a href="InvitedTalks.html">Invited Talks</a></button></p>
+                  <p><a href="InvitedTalks.html" class="btn-exec-outline" style="padding: 6px 18px; font-size: 13px;">View Invited Talks</a></p>
                 </div>
               </div>
             </div><!-- End News item -->
 
             <div class="swiper-slide">
-              <div class="row">
+              <div class="row align-items-center">
                 <div class="col-lg-4">
-                  <img src="https://onlinelibrary.wiley.com/cms/asset/394cac0d-dff9-4074-bf12-8fcea6815e82/ajim.v69.1.cover.gif" class="img-fluid" alt="">
+                  <img src="https://onlinelibrary.wiley.com/cms/asset/394cac0d-dff9-4074-bf12-8fcea6815e82/ajim.v69.1.cover.gif" class="img-fluid rounded" alt="American Journal of Industrial Medicine Cover">
                 </div>
                 <div class="col-lg-8 pt-4 pt-lg-0 content">
-                  <h4>Research Paper Published</h4>
+                  <h4>Landmark 20-Year Study on Robot-Related Workplace Claims</h4>
                   <h5>February, 2026</h5>
                   <p>
-                    Our study, titled "Robot-Related Workers’ Compensation Claims in Ohio, 2001–2020," published in the <i>American Journal of Industrial Medicine</i>, investigates 1,076 robot-related claims spanning two decades. Findings indicate that 85% were medical-only claims, involving either medical care alone or seven or fewer days away from work. This research expands upon existing robot-related injury literature by analyzing the largest dataset of its kind to date.
+                    Our study, <i>"Robot-Related Workers’ Compensation Claims in Ohio, 2001–2020,"</i> published in the <i>American Journal of Industrial Medicine</i>, investigates 1,076 robot-related claims spanning two decades—the largest empirical dataset of its kind to inform national robotics safety standards and workplace design.
                   </p>
-                  <p><button type="submit"><a href="https://doi.org/10.1002/aijm.70067">DOI</a></button></p>
+                  <p><a href="https://doi.org/10.1002/aijm.70067" target="_blank" class="btn-exec-outline" style="padding: 6px 18px; font-size: 13px;">Read Article (DOI)</a></p>
                 </div>
               </div>
             </div><!-- End News item -->
 
             <div class="swiper-slide">
-              <div class="row">
+              <div class="row align-items-center">
                 <div class="col-lg-4">
-                  <img src="assets/img/News/Sep25.jpg" class="img-fluid" alt="">
+                  <img src="assets/img/News/Sep25.jpg" class="img-fluid rounded" alt="Best Oral Presentation Award">
                 </div>
                 <div class="col-lg-8 pt-4 pt-lg-0 content">
-                  <h4>Best Oral Presentation Award</h4>
+                  <h4>Best Oral Presentation Award & STEM Outreach</h4>
                   <h5>September, 2025</h5>
                   <p>
-                    Our study, titled "Pollination Process with a Collaborative Robotic Platform," received the Best Oral Presentation Award in <i>the 2nd International Online Conference on Biomimetics</i>. The research team would like to express its sincere gratitude to the students from Morgantown High School for their participation in data collection and their valuable contributions to this study.
+                    Our study, <i>"Pollination Process with a Collaborative Robotic Platform,"</i> received the Best Oral Presentation Award at the <i>2nd International Online Conference on Biomimetics</i>. This project also integrated local STEM outreach, engaging students from Morgantown High School in hands-on robotics data collection and experimentation.
                   </p>
-                  <p><button type="submit"><a href="https://sciforum.net/event/IOCB2025">HTML</a></button></p>
+                  <p><a href="https://sciforum.net/event/IOCB2025" target="_blank" class="btn-exec-outline" style="padding: 6px 18px; font-size: 13px;">Conference Details</a></p>
                 </div>
               </div>
             </div><!-- End News item -->
 
             <div class="swiper-slide">
-              <div class="row">
+              <div class="row align-items-center">
                 <div class="col-lg-4">
-                  <img src="https://onlinelibrary.wiley.com/cms/asset/04a61898-98b8-4c8c-9f3a-8153650ae9ca/ajim.v68.5.cover.gif" class="img-fluid" alt="">
+                  <img src="https://onlinelibrary.wiley.com/cms/asset/04a61898-98b8-4c8c-9f3a-8153650ae9ca/ajim.v68.5.cover.gif" class="img-fluid rounded" alt="Industrial Robotics and the Future of Work">
                 </div>
                 <div class="col-lg-8 pt-4 pt-lg-0 content">
-                  <h4>Research Paper Published on American Journal of Industrial Medicine</h4>
+                  <h4>Multi-Disciplinary Perspective: Industrial Robotics and the Future of Work</h4>
                   <h5>June, 2025</h5>
                   <p>
-                    Our manuscript, titled "Bio-Inspired Motion Emulation for Social Robots: A Real-Time Trajectory Generation and Control Approach," has been published in <i>Biomimetics</i>. This paper explores the implementation of motion trajectories for a dual-arm humanoid robot, synthesized from real human movements.
+                    Co-authored <i>"Industrial Robotics and the Future of Work"</i> in the <i>American Journal of Industrial Medicine</i>, synthesizing cross-disciplinary insights on emerging automation trends, workforce training needs, and proactive engineering controls for collaborative industrial environments.
                   </p>
-                  <p><button type="submit"><a href="https://doi.org/10.3390/biomimetics9090557">DOI</a></button></p>
+                  <p><a href="https://doi.org/10.1002/ajim.23729" target="_blank" class="btn-exec-outline" style="padding: 6px 18px; font-size: 13px;">Read Article (DOI)</a></p>
                 </div>
               </div>
             </div><!-- End News item -->
 
-
             <div class="swiper-slide">
-              <div class="row">
+              <div class="row align-items-center">
                 <div class="col-lg-4">
-                  <img src="assets/img/News/Sep24.jpg" class="img-fluid" alt="">
+                  <img src="assets/img/News/Sep24.jpg" class="img-fluid rounded" alt="Biomimetics Publication">
                 </div>
                 <div class="col-lg-8 pt-4 pt-lg-0 content">
-                  <h4>Research Paper Published on Biomimetics</h4>
+                  <h4>Research Paper Published in Biomimetics</h4>
                   <h5>September, 2024</h5>
                   <p>
-                    Our manuscript, titled "Bio-Inspired Motion Emulation for Social Robots: A Real-Time Trajectory Generation and Control Approach," has been published in <i>Biomimetics</i>. This paper explores the implementation of motion trajectories for a dual-arm humanoid robot, synthesized from real human movements.
+                    Our manuscript, <i>"Bio-Inspired Motion Emulation for Social Robots: A Real-Time Trajectory Generation and Control Approach,"</i> was published in <i>Biomimetics</i>, demonstrating real-time trajectory synthesis for dual-arm humanoid robots modeled on natural human kinematics.
                   </p>
-                  <p><button type="submit"><a href="https://doi.org/10.3390/biomimetics9090557">DOI</a></button></p>
+                  <p><a href="https://doi.org/10.3390/biomimetics9090557" target="_blank" class="btn-exec-outline" style="padding: 6px 18px; font-size: 13px;">Read Article (DOI)</a></p>
                 </div>
               </div>
             </div><!-- End News item -->
@@ -219,84 +416,24 @@
       </div>
     </section><!-- End Research News Section -->
 
-    <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Experiences</h2>
-          <p>   </p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-6">
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Ph.D. of Mechanical Engineering</h4>
-              <h5>1999 - 2005</h5>
-              <p><em>Purdue University, West Lafayette, IN</em></p>
-            </div>
-            <div class="resume-item">
-              <h4>Master of Mechanical Engineering</h4>
-              <h5>1994 - 1996</h5>
-              <p><em>National Sun Yat-sen University, Kaohsiung, Taiwan</em></p>
-            </div>
-            <div class="resume-item">
-              <h4>Bachelor of Engineering</h4>
-              <h5>1990 - 1994</h5>
-              <p><em>National Sun Yat-sen University, Kaohsiung, Taiwan</em></p>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>Mechanical Engineer / Coordinator</h4>
-              <h5>2018 - Present</h5>
-              <p><em>NIOSH, Morgantown, WV </em></p>
-              <ul>
-                <li>Coordinator of the Center for Occupational Robotics Research</li>
-                <li>Team lead of the Safety Control Team (SCT) </li>
-                <li>Member of o	ANSI/A3 Standard Committee Member (R15.06 Safety Requirements for Industrial Robots and Robot Systems)</li>
-                <li>Member of o	ANSI/A3 Standard Committee Member (R15.08 Safety Requirements for Industrial Mobile Robots and Robot Systems)</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Co-Chair / The Networking and Information Technology Research and Development (NITRD) Program</h4>
-              <h5>2024 - Present</h5>
-              <p><em>Intelligent Robotics and Automation Systems (IRAS) Interagency Working Group (IWG)</em></p>
-            </div>
-            <div class="resume-item">
-              <h4>Associate Professor</h4>
-              <h5>2017 - 2018</h5>
-              <p><em>Embry-Riddle Aeronautical University, Daytona Beach, FL</em></p>
-            </div>
-            <div class="resume-item">
-              <h4>Assistant Professor</h4>
-              <h5>2010 - 2017</h5>
-              <p><em>West Virginia University, Morgantown, WV</em></p>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section><!-- End Resume Section -->
-
-    <!-- ======= Portfolio Section ======= -->
+    <!-- ======= Strategic Research Pillars / Portfolio Section ======= -->
     <section id="portfolio" class="portfolio section-bg">
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
-          <h2>Current Projects</h2>
-          <p> </p>
+          <h2>Strategic Research Pillars & Projects</h2>
+          <p class="pillar-summary">
+            My research program integrates <strong>Human–Robot Collaboration</strong>, <strong>Cyber-Physical Systems & Digital Twins</strong>, and <strong>Intelligent Mechatronic Control</strong> to create resilient, safe, and adaptive technologies for high-consequence environments.
+          </p>
         </div>
 
         <div class="row">
           <div class="col-lg-12 d-flex justify-content-center" data-aos="fade-up" data-aos-delay="100">
             <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">All</li>
-              <li data-filter=".filter-robotics">Robotics</li>
-              <li data-filter=".filter-mechatronics">Mechatronics</li>
-              <li data-filter=".filter-control">Control</li>
+              <li data-filter="*" class="filter-active">All Thrusts</li>
+              <li data-filter=".filter-robotics">Human-Robot Systems</li>
+              <li data-filter=".filter-mechatronics">Mechatronics & Energy</li>
+              <li data-filter=".filter-control">Intelligent Control</li>
             </ul>
           </div>
         </div>
@@ -309,7 +446,7 @@
                 <img src="assets/img/Projects/ROVTether/ROV_Tether_Overview.png" class="img-fluid" alt="ROV tether dynamics, current loading, seabed contact, and active tether management">
               </a>
               <div class="portfolio-info">
-                <h4>Robotics</h4>
+                <h4>Robotics & Marine Systems</h4>
                 <p>ROV-Tether Dynamics and Active Tether Management</p>
                 <div class="portfolio-links">
                   <a href="assets/img/Projects/ROVTether/ROV_Tether_Overview.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="ROV-Tether Dynamics and Active Tether Management"><i class="bx bx-plus"></i></a>
@@ -321,13 +458,13 @@
 
           <div class="col-lg-4 col-md-6 portfolio-item filter-robotics">
             <div class="portfolio-wrap">
-              <img src="https://marvin-cheng.github.io/assets/img/Projects/CollisionHRI/Cover.jpg" class="img-fluid" alt="">
+              <img src="assets/img/Projects/CollisionHRI/Cover.jpg" class="img-fluid" alt="Safe Operations of Construction Robots">
               <div class="portfolio-info">
-                <h4>Robotics</h4>
-                <p>Safe Operations of Construction Robots </p>
+                <h4>Human-Robot Collaboration</h4>
+                <p>Safe Operations of Construction Robots</p>
                 <div class="portfolio-links">
-                  <a href="https://marvin-cheng.github.io/assets/img/Projects/CollisionHRI/Cover.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Safe Operation of Robots"><i class="bx bx-plus"></i></a>
-                  <a href="https://marvin-cheng.github.io/CollisionHRI.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
+                  <a href="assets/img/Projects/CollisionHRI/Cover.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Safe Operation of Construction Robots"><i class="bx bx-plus"></i></a>
+                  <a href="CollisionHRI.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
               </div>
             </div>
@@ -335,13 +472,13 @@
 
           <div class="col-lg-4 col-md-6 portfolio-item filter-robotics">
             <div class="portfolio-wrap">
-              <img src="assets/img/Projects/PathPlanning/Cover.jpg" class="img-fluid" alt="">
+              <img src="assets/img/Projects/PathPlanning/Cover.jpg" class="img-fluid" alt="Contact Avoidance and Path Planning">
               <div class="portfolio-info">
-                <h4>Robotics</h4>
+                <h4>Autonomous Navigation</h4>
                 <p>Contact Avoidance and Path Planning</p>
                 <div class="portfolio-links">
-                  <a href="https://marvin-cheng.github.io/assets/img/Projects/PathPlanning/Cover.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Contact Avoidance"><i class="bx bx-plus"></i></a>
-                  <a href="https://marvin-cheng.github.io/PathPlanning.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
+                  <a href="assets/img/Projects/PathPlanning/Cover.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Contact Avoidance and Path Planning"><i class="bx bx-plus"></i></a>
+                  <a href="PathPlanning.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
               </div>
             </div>
@@ -349,13 +486,13 @@
 
           <div class="col-lg-4 col-md-6 portfolio-item filter-mechatronics">
             <div class="portfolio-wrap">
-              <img src="https://marvin-cheng.github.io/assets/img/Projects/EnergyHarvesting/Cover.jpg" class="img-fluid" alt="">
+              <img src="assets/img/Projects/EnergyHarvesting/Cover.jpg" class="img-fluid" alt="Energy Harvesting Mechanism">
               <div class="portfolio-info">
-                <h4>Mechatronics</h4>
+                <h4>Mechatronics & Sustainability</h4>
                 <p>Energy Harvesting Mechanism</p>
                 <div class="portfolio-links">
-                  <a href="https://marvin-cheng.github.io/assets/img/Projects/EnergyHarvesting/Cover.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Energy Harvesting Mechanism "><i class="bx bx-plus"></i></a>
-                  <a href="https://marvin-cheng.github.io/EnergyHarvesting.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
+                  <a href="assets/img/Projects/EnergyHarvesting/Cover.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Energy Harvesting Mechanism"><i class="bx bx-plus"></i></a>
+                  <a href="EnergyHarvesting.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
               </div>
             </div>
@@ -363,13 +500,13 @@
 
           <div class="col-lg-4 col-md-6 portfolio-item filter-control">
             <div class="portfolio-wrap">
-              <img src="https://marvin-cheng.github.io/assets/img/Projects/robotcontrol/cover.jpg" class="img-fluid" alt="">
+              <img src="assets/img/Projects/robotcontrol/cover.jpg" class="img-fluid" alt="Robot Control">
               <div class="portfolio-info">
-                <h4>Control</h4>
-                <p>Robot Control</p>
+                <h4>Intelligent Control</h4>
+                <p>Adaptive & Fault-Tolerant Robot Control</p>
                 <div class="portfolio-links">
-                  <a href="https://marvin-cheng.github.io/assets/img/Projects/robotcontrol/cover.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Robot Control"><i class="bx bx-plus"></i></a>
-                  <a href="https://marvin-cheng.github.io/RobotControl.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
+                  <a href="assets/img/Projects/robotcontrol/cover.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Robot Control"><i class="bx bx-plus"></i></a>
+                  <a href="RobotControl.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
               </div>
             </div>
@@ -385,96 +522,80 @@
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
-          <h2>Recent Publications and Invited Talks</h2>
-          <p>Selected work from 2024 through October 2026.</p>
+          <h2>Recent Publications & Invited Talks</h2>
+          <p>Selected peer-reviewed scholarship and keynotes (2024–2026).</p>
         </div>
 
         <div class="row">
           <div class="col-lg-6">
             <h3 class="publication-title"><b>Recent Journal Publications</b> (2024–2026)</h3>
-            <div class="portfolio-links">
-              <button><a href="PublicationList.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Journal Publication List">Full Journal Publication List</a></button>
-              <button><a href="ConferenceList.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Recent Conference Publication List">Recent Conference Publications</a></button>
-              <p></p>
+            <div class="portfolio-links mb-3">
+              <a href="PublicationList.html" class="portfolio-details-lightbox btn-exec-outline" data-glightbox="type: external" style="padding: 6px 16px; font-size: 13px;" title="Journal Publication List">Full Journal List</a>
+              <a href="ConferenceList.html" class="portfolio-details-lightbox btn-exec-outline" data-glightbox="type: external" style="padding: 6px 16px; font-size: 13px;" title="Recent Conference Publication List">Conference Proceedings</a>
             </div>
+
             <div class="publication-item">
               <h4><img src="assets/img/document-icon.jpg" width="15" height="15" alt=""> Robot-Related Workers' Compensation Claims in Ohio, 2001-2020</h4>
               <h5>V. Suresh, S. Konda, J. M. Haney, H. E. Camargo, M. Cheng, D. Weaver, S. J. Wurzelbacher, A. R. Meyers, S. Naber, and M. Lampl</h5>
-              <p><em>American Journal of Industrial Medicine, 69(3), 2026</em> <button type="submit"><a href="https://doi.org/10.1002/aijm.70067">DOI</a></button></p>
+              <p><em>American Journal of Industrial Medicine, 69(3), 2026</em> <a href="https://doi.org/10.1002/aijm.70067" target="_blank">[DOI]</a></p>
             </div>
             <div class="publication-item">
               <h4><img src="assets/img/document-icon.jpg" width="15" height="15" alt=""> Exploring the Role of Digital Twin Systems in Mine Safety</h4>
               <h5>M. Cheng, J. Carr, B. Bissonette, R. Knuth, and E. J. Haas</h5>
-              <p><em>Mining Engineering, 77(10), 28-31, 2025</em> <button type="submit"><a href="https://me.smenet.org/exploring-the-role-of-digital-twin-systems-in-mine-safety/">HTML</a></button></p>
+              <p><em>Mining Engineering, 77(10), 28-31, 2025</em> <a href="https://me.smenet.org/exploring-the-role-of-digital-twin-systems-in-mine-safety/" target="_blank">[HTML]</a></p>
             </div>
             <div class="publication-item">
               <h4><img src="assets/img/document-icon.jpg" width="15" height="15" alt=""> Industrial Robotics and the Future of Work</h4>
               <h5>J. Howard, V. Murashov, J. Carr, M. Cheng, G. S. Earnest, K. C. Elliott, E. J. Haas, G. Petery, C. R. Reid, P. O. Spielholz, D. Srinivasan, D. Trout, C.-J. Liang, G. Roth, and C. D. Wendt</h5>
-              <p><em>American Journal of Industrial Medicine, 68(6), 2025</em> <button type="submit"><a href="https://doi.org/10.1002/ajim.23729">DOI</a></button></p>
+              <p><em>American Journal of Industrial Medicine, 68(6), 2025</em> <a href="https://doi.org/10.1002/ajim.23729" target="_blank">[DOI]</a></p>
             </div>
             <div class="publication-item">
               <h4><img src="assets/img/document-icon.jpg" width="15" height="15" alt=""> Bio-Inspired Motion Emulation for Social Robots: A Real-Time Trajectory Generation and Control Approach</h4>
               <h5>M. H. Cheng, P.-L. Huang, and H.-C. Chu</h5>
-              <p><em>Biomimetics, 9(9), 557, 2024</em> <button type="submit"><a href="https://doi.org/10.3390/biomimetics9090557">DOI</a></button></p>
+              <p><em>Biomimetics, 9(9), 557, 2024</em> <a href="https://doi.org/10.3390/biomimetics9090557" target="_blank">[DOI]</a></p>
             </div>
             <div class="publication-item">
               <h4><img src="assets/img/document-icon.jpg" width="15" height="15" alt=""> Designing an Experimental Platform to Assess Ergonomic Factors and Distraction Index in Law Enforcement Vehicles during Mission-Based Routes</h4>
               <h5>M. H. Cheng, J. Guan, H. K. Dave, R. S. White, R. L. Whisler, J. V. Zwiener, H. E. Camargo, and R. S. Current</h5>
-              <p><em>Machines, 12(8), 502, 2024</em> <button type="submit"><a href="https://doi.org/10.3390/machines12080502">DOI</a></button></p>
+              <p><em>Machines, 12(8), 502, 2024</em> <a href="https://doi.org/10.3390/machines12080502" target="_blank">[DOI]</a></p>
             </div>
             <div class="publication-item">
               <h4><img src="assets/img/document-icon.jpg" width="15" height="15" alt=""> Ethics of Artificial Intelligence and Robotics in the Architecture, Engineering, and Construction Industry</h4>
               <h5>C.-J. Liang, T.-H. Le, Y. Ham, B. R. K. Mantha, M. H. Cheng, and J. J. Lin</h5>
-              <p><em>Automation in Construction, 162, 105369, 2024</em> <button type="submit"><a href="https://doi.org/10.1016/j.autcon.2024.105369">DOI</a></button></p>
+              <p><em>Automation in Construction, 162, 105369, 2024</em> <a href="https://doi.org/10.1016/j.autcon.2024.105369" target="_blank">[DOI]</a></p>
             </div>
 
-            <h3 class="publication-title mt-4"><b>Recent Conference & Workshop Publications</b></h3>
+            <h3 class="publication-title mt-4"><b>Selected Conference & Workshop Publications</b></h3>
             <div class="publication-item">
               <h4><img src="assets/img/document-icon.jpg" width="15" height="15" alt=""> Immersive Virtual Reality for Evaluating Construction Worker Responses to Safety Hazards in Robotic Construction Workplaces</h4>
               <h5>M. H. Cheng, H. K. Dave, H. E. Camargo, C.-J. Liang, and D. Weaver</h5>
-              <p><em>5th Workshop on Future of Construction: Collaborative Robots for Fabrication, Manufacturing, and Inspection, IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, PA, September 27-October 1, 2026</em></p>
+              <p><em>5th Workshop on Future of Construction, IEEE/RSJ IROS, Pittsburgh, PA, Sept 27–Oct 1, 2026</em></p>
             </div>
             <div class="publication-item">
               <h4><img src="assets/img/document-icon.jpg" width="15" height="15" alt=""> Human Factors in the Demolition Robot Hazard Zone: A Multi-Factor Virtual Reality Investigation</h4>
               <h5>H. E. Camargo and M. H. Cheng</h5>
-              <p><em>5th Workshop on Future of Construction: Collaborative Robots for Fabrication, Manufacturing, and Inspection, IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, PA, September 27-October 1, 2026</em></p>
-            </div>
-            <div class="publication-item">
-              <h4><img src="assets/img/document-icon.jpg" width="15" height="15" alt=""> Investigating Human Responses to Demolition Robots in a Simulated Construction Environment</h4>
-              <h5>H. E. Camargo and M. H. Cheng</h5>
-              <p><em>3rd International Electronic Conference on Machines and Applications, May 12-14, 2026</em></p>
+              <p><em>5th Workshop on Future of Construction, IEEE/RSJ IROS, Pittsburgh, PA, Sept 27–Oct 1, 2026</em></p>
             </div>
             <div class="publication-item">
               <h4><img src="assets/img/document-icon.jpg" width="15" height="15" alt=""> Adaptive Path Planning for Drone-Based Construction Site Inspection Using Fractal Image Processing and Deep Learning</h4>
               <h5>M. H. Cheng and H. Dave</h5>
-              <p><em>3rd International Electronic Conference on Machines and Applications, May 12-14, 2026</em></p>
-            </div>
-            <div class="publication-item">
-              <h4><img src="assets/img/document-icon.jpg" width="15" height="15" alt=""> PetSense: An Integrated System for Real-Time Cat Activity and Affective Monitoring</h4>
-              <h5>M. H. Cheng, H. E. Camargo, A. C. Cheng, and N. Camargo</h5>
-              <p><em>6th International Electronic Conference on Applied Sciences, December 9-11, 2025</em></p>
-            </div>
-            <div class="publication-item">
-              <h4><img src="assets/img/document-icon.jpg" width="15" height="15" alt=""> Pollination Process with a Collaborative Robotic Platform</h4>
-              <h5>M. H. Cheng and A. Y. Cheng</h5>
-              <p><em>2nd International Online Conference on Biomimetics, September 16-18, 2025</em></p>
+              <p><em>3rd International Electronic Conference on Machines and Applications, May 12–14, 2026</em></p>
             </div>
             <div class="publication-item">
               <h4><img src="assets/img/document-icon.jpg" width="15" height="15" alt=""> Adaptive Fractal Quadtree Approach for Efficient Drone-Based Construction Site Safety Inspection</h4>
               <h5>M. H. Cheng, C.-J. Liang, and H. E. Camargo</h5>
-              <p><em>42nd International Symposium on Automation and Robotics in Construction (ISARC), pp. 97-104, Montreal, Canada, July 28-31, 2025</em></p>
+              <p><em>42nd International Symposium on Automation and Robotics in Construction (ISARC), pp. 97–104, Montreal, Canada, July 28–31, 2025</em></p>
             </div>
           </div>
 
           <div class="col-lg-6">
             <h3 class="publication-title"><b>Invited Talks, Keynotes & Seminars</b> (2024–2026)</h3>
-            <div class="portfolio-links">
-              <button><a href="InvitedTalks.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Full Invited Talk List">Full Invited Talk List</a></button>
-              <p></p>
+            <div class="portfolio-links mb-3">
+              <a href="InvitedTalks.html" class="portfolio-details-lightbox btn-exec-outline" data-glightbox="type: external" style="padding: 6px 16px; font-size: 13px;" title="Full Invited Talk List">Full Invited Talk Archive</a>
             </div>
             <div class="publication-item">
               <h4><img src="assets/img/presentation-icon.png" width="15" height="15" alt=""> Advancing Robotics Safety in Construction—Robot Collaboration, Automation, and Intelligent Systems</h4>
-              <h5>Invited Keynote, 5th Workshop on Future of Construction: Collaborative Robots for Fabrication, Manufacturing, and Inspection, IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, PA</h5>
+              <h5>Invited Keynote, 5th Workshop on Future of Construction, IEEE/RSJ IROS, Pittsburgh, PA</h5>
               <p><em>September 27, 2026</em></p>
             </div>
             <div class="publication-item">
@@ -510,65 +631,61 @@
             <div class="publication-item">
               <h4><img src="assets/img/presentation-icon.png" width="15" height="15" alt=""> Human-Robot Collaboration in Construction</h4>
               <h5>2024 NORA Construction Sector Council Meeting, Washington, DC</h5>
-              <p><em>November 20-21, 2024</em></p>
+              <p><em>November 20–21, 2024</em></p>
             </div>
           </div>
         </div>
       </div>
     </section><!-- End Publication Section -->
 
-    <!-- ======= Teaching Section ======= -->
-    <section id="teaching" class="resume">
+    <!-- ======= Academic Excellence & Mentorship Section ======= -->
+    <section id="teaching" class="resume section-bg">
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
-          <h2>Teaching Experiences</h2>
-          <p>   </p>
+          <h2>Academic Excellence & Student Mentorship</h2>
+          <p>Curriculum innovation, ABET-accredited instruction, and experiential student competition leadership.</p>
         </div>
 
         <div class="row">
           <div class="col-lg-6">
-            <h3 class="resume-title">Courses Taught</h3>
+            <h3 class="resume-title">Curriculum & Courses Taught</h3>
             <div class="resume-item">
-              <h4>Undergraduate Courses</h4>
-              <ul style="list-style: none;">
-                <li><i class="bi bi-pin"></i> Statics</li>
-                <li><i class="bi bi-pin"></i> Dynamics </li>
-                <li><i class="bi bi-pin"></i> Control Systems</li>
-                <li><i class="bi bi-pin"></i> Mechatronics</li>
-                <li><i class="bi bi-pin"></i> Robotics</li>
-              </ul>
-             </div>
-            <div class="resume-item">
-              <h4>Graduate Courses</h4>
-              <ul style="list-style: none;">
-                <li><i class="bi bi-pin"></i> Advanced Vibrations</li>
-                <li><i class="bi bi-pin"></i> Linear Control </li>
-                <li><i class="bi bi-pin"></i> Nonlinear Control Systems</li>
-                <li><i class="bi bi-pin"></i> Mechatronics</li>
-                <li><i class="bi bi-pin"></i> Embedded Systems</li>
+              <h4>Core & Elective Undergraduate Courses</h4>
+              <ul style="list-style: none; padding-left: 0;">
+                <li><i class="bi bi-check2-circle text-primary"></i> Statics & Dynamics</li>
+                <li><i class="bi bi-check2-circle text-primary"></i> Control Systems</li>
+                <li><i class="bi bi-check2-circle text-primary"></i> Mechatronics & Instrumentation</li>
+                <li><i class="bi bi-check2-circle text-primary"></i> Introduction to Robotics</li>
               </ul>
             </div>
             <div class="resume-item">
-              <h4>Student Research Team</h4>
-              <h5>NASA Centennial Challenges: Sample Robot Return Challenge (2014~2016)</h5>
-              <p>The student research team at West Virginia University achieved a remarkable milestone by successfully guiding their robot, Cataglyphis, to earn 11 points and secure first place in the Level 2 competition of NASA’s Sample Return Robot Challenge, part of the Centennial Challenges program. Their outstanding performance earned a $750,000 prize—the largest ever awarded in the five-year history of the Challenge.</p>
-              <iframe width="420" height="315" src="https://www.youtube.com/embed/ThKvmDHuXdU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <h4>Graduate Courses Developed & Taught</h4>
+              <ul style="list-style: none; padding-left: 0;">
+                <li><i class="bi bi-check2-circle text-primary"></i> Linear & Nonlinear Control Systems</li>
+                <li><i class="bi bi-check2-circle text-primary"></i> Advanced Mechatronics & Embedded Systems</li>
+                <li><i class="bi bi-check2-circle text-primary"></i> Advanced Mechanical Vibrations</li>
+              </ul>
+            </div>
+            <div class="resume-item">
+              <h4>Teaching & Educational Recognition</h4>
+              <p><strong>Outstanding Teacher Award (2016)</strong> — Statler College of Engineering and Mineral Resources, West Virginia University</p>
+              <p><strong>The George W. Weaver Award for Excellent Teaching (2015)</strong> — Department of Mechanical and Aerospace Engineering, West Virginia University</p>
+              <p><strong>The Magoon Teaching Assistant Award (2005)</strong> — College of Engineering, Purdue University</p>
             </div>
           </div>
+
           <div class="col-lg-6">
-            <h3 class="resume-title">Teaching Awards</h3>
+            <h3 class="resume-title">Experiential Learning & Flagship Mentorship</h3>
             <div class="resume-item">
-              <h4>Outstanding Teacher Award</h4>
-              <p><em>2016, Statler College of Engineering and Mineral Resources, West Virginia University</em></p>
-            </div>
-            <div class="resume-item">
-              <h4>The George W. Weaver Award, Excellent Teaching</h4>
-              <p><em>2015, Department of Mechanical and Aerospace Engineering , West Virginia University</em></p>
-            </div>
-            <div class="resume-item">
-              <h4>The Magoon Teaching Assistant Award</h4>
-              <p><em>2005, Outstanding Graduate Student for Excellence in Teaching, Purdue University</em></p>
+              <h4>NASA Centennial Challenges: Sample Return Robot Challenge</h4>
+              <h5>2014 – 2016 | West Virginia University Faculty Advisor</h5>
+              <p>
+                Mentored the WVU interdisciplinary student robotics team in designing and deploying <em>Cataglyphis</em>, an autonomous planetary navigation rover. The team secured <strong>1st Place in the Level 2 competition</strong>, earning a <strong>$750,000 prize</strong>—the largest single award in the five-year history of the NASA Challenge.
+              </p>
+              <div class="ratio ratio-16x9 mt-3">
+                <iframe src="https://www.youtube.com/embed/ThKvmDHuXdU" title="WVU NASA Sample Return Robot Challenge" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
             </div>
           </div>
         </div>
@@ -576,22 +693,79 @@
       </div>
     </section><!-- End Teaching Section -->
 
+    <!-- ======= Career & Education Section ======= -->
+    <section id="resume" class="resume">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Career & Education</h2>
+          <p>Summary of academic appointments, federal leadership roles, and engineering credentials.</p>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-6">
+            <h3 class="resume-title">Education</h3>
+            <div class="resume-item">
+              <h4>Ph.D. in Mechanical Engineering</h4>
+              <h5>1999 – 2005</h5>
+              <p><em>Purdue University, West Lafayette, IN</em></p>
+            </div>
+            <div class="resume-item">
+              <h4>M.S. in Mechanical Engineering</h4>
+              <h5>1994 – 1996</h5>
+              <p><em>National Sun Yat-sen University, Kaohsiung, Taiwan</em></p>
+            </div>
+            <div class="resume-item">
+              <h4>B.S. in Mechanical Engineering</h4>
+              <h5>1990 – 1994</h5>
+              <p><em>National Sun Yat-sen University, Kaohsiung, Taiwan</em></p>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <h3 class="resume-title">Leadership & Academic Appointments</h3>
+            <div class="resume-item">
+              <h4>Co-Chair, Intelligent Robotics & Autonomous Systems (IRAS) IWG</h4>
+              <h5>2024 – Present</h5>
+              <p><em>Networking and Information Technology Research and Development (NITRD) Program</em></p>
+            </div>
+            <div class="resume-item">
+              <h4>Coordinator, Center for Occupational Robotics Research (CORR) & Team Lead</h4>
+              <h5>2018 – Present</h5>
+              <p><em>National Institute for Occupational Safety and Health (NIOSH / CDC), Morgantown, WV</em></p>
+              <ul>
+                <li>Coordinator of the Center for Occupational Robotics Research (CORR)</li>
+                <li>Team Lead of the Safety Controls Team (SCT)</li>
+                <li>Committee Member, ANSI/A3 R15.06 (Safety Requirements for Industrial Robots and Robot Systems)</li>
+                <li>Committee Member, ANSI/A3 R15.08 (Safety Requirements for Industrial Mobile Robots and Robot Systems)</li>
+              </ul>
+            </div>
+            <div class="resume-item">
+              <h4>Associate Professor</h4>
+              <h5>2017 – 2018</h5>
+              <p><em>Embry-Riddle Aeronautical University, Daytona Beach, FL</em></p>
+            </div>
+            <div class="resume-item">
+              <h4>Assistant Professor</h4>
+              <h5>2010 – 2017</h5>
+              <p><em>West Virginia University, Morgantown, WV</em></p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section><!-- End Resume Section -->
 
   </main><!-- End #main -->
 
   <!-- ======= Footer ======= -->
   <footer id="footer">
     <div class="container">
-      
       <div class="copyright">
-        &copy; Copyright <strong><span>Marvin Cheng</span></strong>. All Rights Reserved
+        © Copyright <strong><span>Marvin Cheng</span></strong>. All Rights Reserved
       </div>
       <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you purchased the pro version. -->
-        <!-- Licensing information: [license-url] -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/free-html-bootstrap-template-my-resume/ -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+        Designed with <a href="https://bootstrapmade.com/">BootstrapMade</a>
       </div>
     </div>
   </footer><!-- End Footer -->
